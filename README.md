@@ -24,3 +24,6 @@ I build reusable libraries, tools, and services.
 ---
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fateme-hashemi)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mis-hashemi&show_icons=true&theme=default&hide=issues)
+
